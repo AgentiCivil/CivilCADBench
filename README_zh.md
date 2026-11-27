@@ -160,7 +160,7 @@ ccb score runs/<name>
 ## 结果
 
 <p align="center">
-  <a href="https://agenticivil.com/civilcadbench/zh#results"><img src="assets/results_zh.png" alt="七个模型在全部任务上的结果" width="100%"></a>
+  <a href="https://agenticivil.com/civilcadbench/zh#results"><img src="assets/results_zh.png" alt="八个模型在全部任务上的结果" width="100%"></a>
 </p>
 
 在单页上，最好的模型几何 F1 达到 95.5，图层 F1 只有 59.9：线画对了位置，却常常放错图层。案例分析见

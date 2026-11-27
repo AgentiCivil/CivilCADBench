@@ -177,7 +177,7 @@ Details and the exact prompts: [`docs/PROTOCOL.md`](docs/PROTOCOL.md).
 ## Results
 
 <p align="center">
-  <a href="https://agenticivil.com/civilcadbench/#results"><img src="assets/results.png" alt="Results of seven models on all tasks" width="100%"></a>
+  <a href="https://agenticivil.com/civilcadbench/#results"><img src="assets/results.png" alt="Results of eight models on all tasks" width="100%"></a>
 </p>
 
 On single pages the best model reaches a geometry F1 of 95.5 but a layer-aware F1 of only 59.9: it puts lines in the
